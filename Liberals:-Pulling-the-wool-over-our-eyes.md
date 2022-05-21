@@ -1,3 +1,3 @@
-Both major parties used social media to propagate their tribal messages without allowing debate, effectively presenting a false narrative. Liars.
+The Liberal Party of Australia used social media to propagate their tribal messages without allowing debate, effectively presenting a false narrative. Liars.
 
-The Liberal party deliberately used smoke & mirror tactics to remove any comments that didn't agree with them, effectively presenting a false narrative of mostly positive support for their messages. We believe Facebook also lied by not making their participants aware that their comments aren't visible to anyone else besides themselves. YouTube's comment system was also similarly misleading.
+The Liberals deliberately used smoke & mirror tactics to remove any comments that didn't agree with them, effectively presenting a false narrative of mostly positive support for their messages. We believe Facebook also lied by not making their participants aware that their comments aren't visible to anyone else besides themselves. YouTube's comment system was also similarly misleading.
